@@ -29,7 +29,7 @@ The reference project is MIT-licensed. Its original source and copyright notices
 
 ## Run locally
 
-Open `index.html` in a modern browser, or serve this folder with any static web server.
+Install Node.js 22 or newer, then run `npm run dev` and open `http://127.0.0.1:8800`. Run `npm run build` to create a static production build in `dist/`.
 
 ## Roadmap
 
@@ -37,6 +37,6 @@ Open `index.html` in a modern browser, or serve this folder with any static web 
 2. Add letter-level selection, transform handles, snapping, alignment and optical spacing.
 3. Improve image crop, transparent cut-outs and type interaction.
 4. Add SVG and motion poster export.
-5. Add reusable compositions, templates and a local project library.
+5. Add reusable compositions, templates and a local project library.\n6. Add automated browser and rendering regression tests.
 
 This is an evolving personal creative tool, not a commercial launch project.
