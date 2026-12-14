@@ -18,7 +18,7 @@ The reference project is MIT-licensed. Its original source and copyright notices
 - Layer selection, ordering and deletion.
 - Typeface, weight, size, colour, alignment and position controls.
 - Local browser autosave.
-- Import/export editable JSON projects (image embedding is a follow-up).
+- Import and export portable editable JSON projects, including embedded image data.
 - PNG export.
 
 ## Visual system
