@@ -2,7 +2,14 @@
 
 An independent poster composition playground for Studio GH. The first working foundation focuses on fast, tactile poster-making: canvas presets, editable type, shapes, image placement, layers, local autosave and PNG export.
 
-**Live development:** https://github.com/studio-gh/poster-studio
+**Repository:** https://github.com/studio-gh/poster-studio  
+**GitHub Pages URL:** https://studio-gh.github.io/poster-studio/
+
+## Publishing
+
+The `.github/workflows/deploy-pages.yml` workflow builds and deploys the static app to GitHub Pages whenever code is pushed to `main`, and can also be run manually from the Actions tab.
+
+The workflow uses GitHub's Pages deployment actions and configures the Pages site automatically. In repository Settings → Pages, the source should be **GitHub Actions**. The first deployment may take a few minutes; check the **Actions** tab for the deployment result.
 
 ## Direction
 
@@ -29,7 +36,7 @@ The reference project is MIT-licensed. Its original source and copyright notices
 
 ## Run locally
 
-Install Node.js 22 or newer, then run `npm run dev` and open `http://127.0.0.1:8800`. Run `npm run build` to create a static production build in `dist/`.
+Install Node.js 22 or newer, then run `npm run dev` and open `http://127.0.0.1:8800`. Run `npm run build` to create a static production build in `dist/`. Run `npm run check` to validate JavaScript syntax and build the production bundle.
 
 ## Roadmap
 
@@ -37,6 +44,7 @@ Install Node.js 22 or newer, then run `npm run dev` and open `http://127.0.0.1:8
 2. Add letter-level selection, transform handles, snapping, alignment and optical spacing.
 3. Improve image crop, transparent cut-outs and type interaction.
 4. Add SVG and motion poster export.
-5. Add reusable compositions, templates and a local project library.\n6. Add automated browser and rendering regression tests.
+5. Add reusable compositions, templates and a local project library.
+6. Add automated browser and rendering regression tests.
 
 This is an evolving personal creative tool, not a commercial launch project.
