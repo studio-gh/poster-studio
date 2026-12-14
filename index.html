@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffcf4"><title>Poster Studio · Studio GH</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">GH</span><span>STUDIO GH <i> / </i> POSTER STUDIO</span></a><div class="top-actions"><span class="save-state" id="saveState">All changes saved</span><button class="button quiet" id="newBtn">New</button><button class="button quiet" id="openBtn">Open</button><input id="fileOpen" type="file" accept=".json,application/json" hidden><button class="button dark" id="exportBtn">Export PNG ↗</button></div></header>
+<main class="workspace">
+<aside class="panel left-panel"><div class="panel-heading"><span>01 / CANVAS</span><span class="tiny">FORMAT</span></div>
+<label class="field-label" for="format">Artboard size</label><select id="format"><option value="poster">Poster · 2:3</option><option value="a3">A3 · Print</option><option value="story">Story · 9:16</option><option value="square">Square · 1:1</option><option value="landscape">Landscape · 3:2</option></select>
+<div class="section-rule"></div><div class="panel-heading"><span>02 / ADD ELEMENT</span></div>
+<div class="add-grid"><button class="add-tile" id="addText"><b>T</b><span>Text</span></button><button class="add-tile" id="addShape"><b>◯</b><span>Shape</span></button><button class="add-tile" id="addImage"><b>▧</b><span>Image</span></button><input id="imageInput" type="file" accept="image/*" hidden></div>
+<div class="section-rule"></div><div class="panel-heading"><span>03 / LAYERS</span><span class="tiny" id="layerCount">0 ITEMS</span></div><div class="layers" id="layers"></div>
+<div class="layer-actions"><button class="button quiet small" id="upBtn">↑ Forward</button><button class="button quiet small" id="downBtn">↓ Back</button><button class="button quiet small danger" id="deleteBtn">Delete</button></div>
+</aside>
+<section class="stage"><div class="stage-toolbar"><div><span class="eyebrow">YOUR CANVAS</span><strong id="canvasLabel">POSTER / 2:3</strong></div><div class="zoom-control"><button id="zoomOut">−</button><span id="zoomLabel">Fit</span><button id="zoomIn">+</button></div></div><div class="canvas-wrap"><div class="artboard-shell"><canvas id="poster" width="900" height="1350" aria-label="Poster canvas"></canvas></div></div><div class="stage-foot"><span>DRAG TO MOVE · SELECT TO EDIT</span><span id="dimensions">900 × 1350 PX</span></div></section>
+<aside class="panel right-panel"><div class="panel-heading"><span>04 / INSPECTOR</span><span class="tiny" id="selectedType">NO SELECTION</span></div><div id="emptyInspector" class="empty-inspector"><div class="empty-icon">↖</div><strong>Select an element</strong><p>Choose a layer or click an object on the canvas to edit its properties.</p></div><div id="inspector" hidden>
+<label class="field-label" for="objectText">Content</label><textarea id="objectText" rows="3"></textarea>
+<div class="two-fields"><div><label class="field-label" for="fontSize">Size</label><input id="fontSize" type="number" min="8" max="500"></div><div><label class="field-label" for="fontWeight">Weight</label><select id="fontWeight"><option value="400">Regular</option><option value="600">Semibold</option><option value="800">Bold</option><option value="900">Black</option></select></div></div>
+<label class="field-label" for="fontFamily">Typeface</label><select id="fontFamily"><option value="DM Sans">DM Sans</option><option value="Arial">Arial</option><option value="Georgia">Georgia</option><option value="Impact">Impact</option><option value="Courier New">Courier New</option></select>
+<div class="two-fields"><div><label class="field-label" for="fill">Colour</label><input id="fill" type="color" value="#2c2c2c"></div><div><label class="field-label" for="align">Align</label><select id="align"><option value="left">Left</option><option value="center">Centre</option><option value="right">Right</option></select></div></div>
+<div class="section-rule"></div><div class="panel-heading"><span>POSITION & SIZE</span></div><div class="two-fields"><div><label class="field-label" for="posX">X</label><input id="posX" type="number"></div><div><label class="field-label" for="posY">Y</label><input id="posY" type="number"></div><div><label class="field-label" for="objW">Width</label><input id="objW" type="number"></div><div><label class="field-label" for="objH">Height</label><input id="objH" type="number"></div></div>
+<div class="section-rule"></div><div class="panel-heading"><span>ARTBOARD</span></div><label class="field-label" for="background">Background</label><input id="background" type="color" value="#fffcf4">
+</div></aside>
+</main><div class="toast" id="toast" role="status"></div><script type="module" src="app.js"></script></body></html>
