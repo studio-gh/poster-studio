@@ -1,8 +1,12 @@
 {
-  "name":"@studio-gh/poster-studio",
-  "version":"0.1.0",
-  "private":true,
-  "type":"module",
-  "scripts":{"dev":"npx serve .","build":"node scripts/build.mjs"},
-  "description":"An experimental typography and poster composition studio by Studio GH."
+  "name": "@studio-gh/poster-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && npm run build"
+  },
+  "description": "An experimental typography and poster composition studio by Studio GH."
 }
